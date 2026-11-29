@@ -10,6 +10,7 @@ import stressmanagement from "../images copy/stressmanagement.png";
 import mindset from "../images copy/maxresdefault (1).jpg";
 import tsnmee from "../images copy/diabesity (2).png";
 import SummitInfo from './infosummit';
+import energy from "../images copy/energysummit.png";
 import azts from "../images copy/energysummit.png";
 import { Button } from 'react-bootstrap';
 import SummitForm from './SummitForm';
@@ -92,6 +93,11 @@ const { t } = useTranslation("common");
            <div>
           <a href='https://telehealth.decentmed.org/signup'>
             <img className='gridimag' src={stressmanagement} alt='DecentMed Summit' />
+          </a>
+          </div>
+           <div>
+          <a href='https://telehealth.decentmed.org/signup'>
+            <img className='gridimag' src={energy} alt='DecentMed Summit' />
           </a>
           </div>
         <Button className="custom-btn" href="https://telehealth.decentmed.org/signup" target="_blank">{t("Buy Summit")}</Button>  {/* Added Bootstrap Button */}
