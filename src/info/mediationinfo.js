@@ -6,6 +6,7 @@ import 'aos/dist/aos.css';
 import { useEffect } from 'react';
 import { Button, Modal } from 'react-bootstrap';
 import ReactDOM from 'react-dom';
+import botanicals from "../images copy/botanicals.png";
 import { useTranslation } from 'react-i18next';
 import { handleMailClick } from '../utils/mailFallback';
 //import ultt from "../images copy/ultt.png";
@@ -38,6 +39,9 @@ const MeditationInfo = () => {
                       </Modal.Footer>
                     </Modal>,
                     document.body)}
+                     <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                                    <img className='gridimag' src={botanicals} alt='Ac' />
+                                  </a>
       <div style={{ marginTop: '20px', width: '100%' }}>
         <Button style={{ marginRight: '20px' }} className="custom-btn" href="https://wa.me/c/94706681992" target="_blank">{t('Visit Serenity Meditations')}</Button>
         <Button className="custom-btn" href="mailto:serenitymeditation2021@gmail.com" onClick={(e) => handleMailClick(e, 'serenitymeditation2021@gmail.com')}>{t('Contact')}</Button>

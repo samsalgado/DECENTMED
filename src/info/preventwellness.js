@@ -6,6 +6,7 @@ import HealthCoaching from './healthcoaching';
 import amber from "../images copy/amber.png";
 import './Info.css';
 import gsap from "gsap";
+import botanicals from "../images copy/botanicals.png";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import cdm from "../images copy/cdm.png";
 import "./prevent.css";
@@ -64,6 +65,9 @@ useEffect(() => {
    {t("Find Wellness Coaches")}
      </Button>
       </div>
+       <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                                    <img className='gridimag' src={botanicals} alt='Ac' />
+                                  </a>
        <div data-aos="slide-right" className="container-blue">
       <h1 className='center'>{t("Coaching Education: Health Coaches Near Me")}</h1>
         <div data-aos="slide-right" className="pr"> <a href="https://www.cdmhealthandwellness.com/" alt="CDM Health and Wellness"> <img className="gridimag" src={cdm} alt="CDM Health and Wellness" /> </a> </div>

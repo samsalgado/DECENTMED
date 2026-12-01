@@ -4,6 +4,7 @@ import "../App.css";
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import './Info.css';
+import botanicals from "../images copy/botanicals.png";
 import spectraspray from "../images copy/qrcream.png";
 import { useTranslation } from 'react-i18next';
 import { Button, Modal } from 'react-bootstrap';
@@ -62,6 +63,9 @@ const Feld = () => {
           </div>
         </div>
             <div data-aos="slide-right" className="container-blue">
+              <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                <img className='gridimag' src={botanicals} alt='Ac' />
+              </a>
      <a href='https://qrcream.us/' alt="spectra spray">
             <img className='gridimag' src={spectraspray} alt='spectra spray' />
              </a>

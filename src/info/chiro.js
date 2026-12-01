@@ -4,6 +4,7 @@ import "../App.css";
 import './Info.css';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
+import botanicals from "../images copy/botanicals.png";
 import chiroFR from '../images copy/IMG_9300.jpeg';
 import betterhealthsolutions from '../images copy/drk.png';
 import img2 from "../images copy/Screenshot 2025-10-29 at 2.54.20 PM.png";
@@ -102,6 +103,9 @@ const Chiro = () => {
                       </Button>
                       <br />
                        <br />
+                         <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                                         <img className='gridimag' src={botanicals} alt='Ac' />
+                                 </a>
       <div data-aos="slide-right" className="title-container">
         <table className="collapsibles-table">
           <tbody>

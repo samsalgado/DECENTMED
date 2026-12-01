@@ -5,6 +5,7 @@ import ayurveda from "../images copy/ayurveda-science.png";
 import Elements from './elements';
 import Principles from './ayurev';
 import ReactDOM from 'react-dom';
+import botanicals from '../images copy/botanicals.png';
 import pain3 from "../images copy/pain3.png";
 import pain1 from "../images copy/pain1.png";
 import pain2 from "../images copy/pain2.png";
@@ -193,6 +194,9 @@ themerlingroupworld.com/ayurveda for more.
      
       <iframe width="560" height="315" src="https://www.youtube.com/embed/Ah4Usk_zcrg?si=bJ6Y6nEWJDmViuCf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
+        <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                  <img className='gridimag' src={botanicals} alt='Ac' />
+          </a>
     <style jsx>{`
       @media (max-width: 768px) {
         .container-bbblue {
@@ -213,6 +217,7 @@ themerlingroupworld.com/ayurveda for more.
           <div data-aos="slide-right" className='container-blue'>
       <h2>{t("Ayurvedic Oil & Related Ayurvedic Treatments for Pain")}</h2>
       </div>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/hiaYRf_KTKU?si=TT5Px1p5EvevX7b-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
      <a href='https://grhc.love/painrelief' alt="Ayurvedic Oil Pain Treatment">
             <img className='gridimage' src={pain1} alt='Ayurvedic Oil Pain Treatment' />
              </a>

@@ -15,6 +15,7 @@ import specialoffer from "../images copy/specialoffer.png";
 import f from "../images copy/Screenshot 2026-09-07 at 8.03.03 PM.png";
 import eastidaho from "../images copy/eastidaho.png";
 import Confidence from "./confidence";
+import botanicals from "../images copy/botanicals.png";
 import sha from "../images copy/Screenshot 2026-05-14 at 4.29.27 PM.png";
 import dyn from "../images copy/att.s5LUP_WLzm7Q9b_2gMlvv1-KVLtuD9UP2aonax1rE6s.JPG";
 import { useTranslation } from "react-i18next";
@@ -391,6 +392,9 @@ possible for you. So borrow our belief because so many clients have gotten incre
         />
         </div>     
       </div>
+       <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                      <img className='gridimag' src={botanicals} alt='Ac' />
+                    </a>
         <Button className="custom-btn" href="https://www.thrivingbynature.com/" target="_blank">{t('Experience Breakthrough from Burnout')}</Button>
       <br></br>
 

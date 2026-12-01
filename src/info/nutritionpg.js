@@ -67,6 +67,7 @@ import drSebiFrench from '../images copy/IMG_9276.jpeg';
 import cogES from '../images copy/IMG_9277.jpeg'; 
 import cogFR from '../images copy/IMG_9278.jpeg'; 
 import drsebi from '../images copy/drsebi.jpeg';
+import botanicals from "../images copy/botanicals.png";
 import { useTranslation } from 'react-i18next';
 import cogDutch from '../images copy/IMG_9279.jpeg';
 import cogHindi from '../images copy/IMG_9280.jpeg';
@@ -322,7 +323,9 @@ have our first In person event tomorrow in Puerto Varta, Mexico if anyone wants 
     />
     </div>
     </div>
-    
+     <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                                    <img className='gridimag' src={botanicals} alt='Ac' />
+                                  </a>
     <br></br>
           <div data-aos="slide-right" className="container-blue">
 

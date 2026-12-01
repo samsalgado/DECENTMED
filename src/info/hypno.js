@@ -7,6 +7,7 @@ import { useTranslation } from "react-i18next";
 import Collapsible from 'react-collapsible';
 import dp from "../images copy/dp.png";
 import AOS from 'aos';
+import botanicals from "../images copy/botanicals.png";
 import ss from "../images copy/ss.png";
 import 'aos/dist/aos.css';
 import framework from "../images copy/Screenshot 2026-03-21 at 7.56.50 AM.png";
@@ -63,8 +64,12 @@ const {t} = useTranslation('common');
         </div>
         </div>
       </div>
+      
             <Button className="custom-btn" href="https://www.decentmed.org/hypnopract" target="_blank">{t('Find Out How Hypnotherapy Can Help You')}</Button>
       <br></br>
+       <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                <img className='gridimag' src={botanicals} alt='Ac' />
+              </a>
             {showModal && ReactDOM.createPortal(    
           <Modal show={showModal} onHide={() => setShowModal(false)} size="lg" centered className="transcriptt-modal">
         <Modal.Header closeButton>

@@ -8,6 +8,7 @@ import EsBenefits from "./eben";
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import E from "./e";
+import botanicals from "../images copy/botanicals.png";
 import ren from "../images copy/reikiben.png";
 import { Helmet } from "react-helmet";
 import Topbar from "./topbar";
@@ -110,8 +111,11 @@ const learnmore = () => {
      
     </div>
   </div>
-  
 </div>     
+  <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                                         <img className='gridimag' src={botanicals} alt='Ac' />
+                                 </a>
+
       <iframe width="560" height="315" src="https://www.youtube.com/embed/RoNbOhrSAMc?si=VDkJwYAwDABiU2Xw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       <iframe width="560" height="315" src="https://www.youtube.com/embed/dmw4nDIS3ac?si=facb93zUWm9dOjDq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

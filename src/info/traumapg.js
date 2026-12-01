@@ -6,6 +6,7 @@ import 'aos/dist/aos.css';
 import ReactDOM from 'react-dom';
 import book1 from "../images copy/book1.jpg";
 import book2 from "../images copy/book2.jpg";
+import botanicals from "../images copy/botanicals.png";
 import book3 from "../images copy/Calm Your Nervous System_ 5 Tools(1).png";
 import TsBen from './tsben';
 import C from '../pages/cheska';
@@ -180,6 +181,10 @@ plan and YouTube.com/amazinglifedesign. You can also visit their websites at ama
         />
       </div>
     </div>
+            <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                                          <img className='gridimag' src={botanicals} alt='Ac' />
+                                        </a>
+
       <div data-aos="slide-right" className="container-bbblue" style={{
         display: 'flex',
         flexDirection: 'row',
@@ -199,11 +204,14 @@ plan and YouTube.com/amazinglifedesign. You can also visit their websites at ama
       <Collapsible trigger={<div className="collapsible-trigger">{t("Somatic Therapy Exercises PDF")}</div>}>
           <C />
         </Collapsible>
+        
       <Button className="custom-btn" href="https://calendly.com/forestangela9/new-meeting?month=2026-02" target="_blank">
                 {t("Experience Healing")}
             </Button>
+            
       </div>
       </div>
+      
         <div data-aos="slide-right" className="container-blue">
               <div data-aos="slide-right" className='gridimage'>
               <iframe

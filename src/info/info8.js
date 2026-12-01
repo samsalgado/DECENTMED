@@ -7,6 +7,7 @@ import { Button, Modal } from'react-bootstrap';
 import Benefits from "./akbenefits";
 import { useTranslation } from "react-i18next";
 import body from "../images copy/body.jpg"
+import botanicals from '../images copy/botanicals.png';
 const Info8 = () => {
 const {t} = useTranslation('common');
     const [showModal, setShowModal] = useState(false);
@@ -51,6 +52,9 @@ const {t} = useTranslation('common');
         />
         </div>
       </div>
+          <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+              <img className='gridimag' src={botanicals} alt='Ac' />
+      </a>
          <div data-aos="slide-right" className="container-blue">
 
                   <img className='gridimag' src={body} alt='stress management stack' />

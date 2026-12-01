@@ -27,6 +27,7 @@ import ReactDOM from 'react-dom';
 import { Button } from 'react-bootstrap';
 import acutreatsIN from '../images copy/IMG_9305.jpeg';
 import burnout from '../images copy/burnout.jpeg';
+import botanicals from '../images copy/botanicals.png';
 import Acuvids from '../info/acuvids';
 import acuben from '../images copy/acuben.png';
 import { Modal } from 'react-bootstrap';
@@ -321,7 +322,9 @@ const iframeStyle = {
                   <Button className="custom-btn"  onClick={() => window.location.href = 'https://oceantreis.com/'}>
                     {t("Acupuncture in Tampa")}
                   </Button>
-
+        <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+        <img className='gridimag' src={botanicals} alt='Ac' />
+</a>
                      <h1>{t("Acupuncture Prices")}</h1>
 
                   {showModal && ReactDOM.createPortal(

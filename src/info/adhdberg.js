@@ -4,6 +4,7 @@ import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { useEffect } from 'react';
 import "../App.css";
+import botanicals from "../images copy/botanicals.png";
 import { Button} from'react-bootstrap';
 import { useTranslation } from "react-i18next";
 import adhd from "../images copy/adhd.png";
@@ -59,6 +60,9 @@ const {t} = useTranslation('common');
           </div>
         </div>
         <div>
+           <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                                                    <img className='gridimag' src={botanicals} alt='Ac' />
+                                                  </a>
            <div data-aos="slide-right" className="container-blue">
            <Button className="custom-btn" href="https://www.decentmed.org/coaching" target="_blank">{t('Find Out How An AHDH Coach Can Help You')}</Button>
            <a href='https://calendly.com/ambernacolle/15-30min' alt="ADHD Iceberg">

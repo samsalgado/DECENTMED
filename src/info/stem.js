@@ -10,6 +10,7 @@ import stembenefits from '../images copy/stembenefits.png';
 import './Info.css';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
+import botanicals from "../images copy/botanicals.png";
 import whystemcellspanish from '../images copy/IMG_9256.jpeg';
 import { Button, Modal } from 'react-bootstrap';
 import whystemcelldutch from '../images copy/IMG_9257.jpeg';
@@ -68,6 +69,7 @@ const Stem = () => {
                           {t("Find Providers")}
             </Button>
       </div>
+      
         <iframe
           src="https://www.dropbox.com/scl/fi/r86qsdusxy3jrwmqaoirt/Stem-Cell-Disclaimer.mp4?rlkey=0ot9zqoeipk562gpp6g77o6i9&st=carj5m1l&raw=1"          title="YouTube video player"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -80,6 +82,9 @@ const Stem = () => {
         ></iframe>
       </div>
       </div>
+       <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                                          <img className='gridimag' src={botanicals} alt='Ac' />
+                                        </a>
                   <Modal show={showModal} onHide={() => setShowModal(false)} size="lg" className="custom-modal" centered>
                 <Modal.Header closeButton>
                   <Modal.Title>{t("Transcript")}</Modal.Title>

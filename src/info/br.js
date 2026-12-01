@@ -5,6 +5,7 @@ import './acu.css';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import ReactDOM from 'react-dom';
+import botanicals from '../images copy/botanicals.png';
 import Benefits from "./brbenefits";
 import './Info.css';
 const BREATH = () => {
@@ -72,7 +73,7 @@ it's it's going to be so you've got to be passionate about yoga to do it it's no
         </div>
         <iframe
           className="centered-video"
-          src="https://www.youtube.com/embed/w-V-r8gqD5Y?si=W6G1WvAEA-lNjp0Q"
+          src="https://www.youtube.com/embed/k2kxQ2F0DjA?si=TZs7EZrscF6f85OG"
           frameBorder="0"
           allowFullScreen
           title="Rumble video player"
@@ -83,7 +84,12 @@ it's it's going to be so you've got to be passionate about yoga to do it it's no
           }}
         />
         </div>
+        
       </div>
+      <Button className="custom-btn" href="https://activate.scarlettdee.info/" target="_blank">{t("Find Breathwork Coach")}</Button>  
+       <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                  <img className='gridimag' src={botanicals} alt='Ac' />
+          </a>
        <div data-aos="slide-right" className="container-blue">
 
        <div className='gridimag'>

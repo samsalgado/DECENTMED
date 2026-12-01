@@ -9,6 +9,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import case13 from '../images copy/IMG_2793.jpeg';
 import quote from '../images copy/quote.png';
 import { useTranslation } from 'react-i18next';
+import botanicals from "../images copy/botanicals.png";
 import { Button, Modal } from 'react-bootstrap';
 import ReactDOM from 'react-dom';
 gsap.registerPlugin(ScrollTrigger);
@@ -147,6 +148,9 @@ either small doses or in the regular doses but also using off Lael drugs to kill
         </div>
 
       </div>
+        <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                <img className='gridimag' src={botanicals} alt='Ac' />
+              </a>
                 <div data-aos="slide-right" className="container-blue">
               <Button className="custom-btn" href="https://www.drtshannon.com/" target="_blank">{t('Find Out How Dr. Shannon Can Help You')}</Button>
  <style jsx>{`

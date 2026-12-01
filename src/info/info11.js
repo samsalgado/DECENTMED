@@ -14,6 +14,7 @@ import funcmed from "../images copy/Screenshot 2026-05-03 at 7.44.47 PM.png";
 import Benefitts from "./Ben";
 import event6 from "../images copy/taylorholistic.png"
 import { useTranslation } from "react-i18next";
+import botanicals from "../images copy/botanicals.png";
 const Info11 = () => {
 const {t} = useTranslation('common');
  const learnmore = () => {
@@ -291,11 +292,15 @@ const {t} = useTranslation('common');
         <br />
         </div>
          <div data-aos="slide-right">
+          
             <iframe className="rumble" title="Alternative Cancer Treatment" width="640" height="360" src="https://rumble.com/embed/v6zhjpy/?pub=4hu51y" frameborder="0" allowfullscreen></iframe>
           </div>
            
         </div>
       </div>
+        <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                <img className='gridimag' src={botanicals} alt='Ac' />
+              </a>
                           <iframe className="rumble" title="DMED Addressing Diabesity Summit" width="640" height="360" src="https://www.youtube.com/embed/WPK7HeZcQC0?si=sm2Hav2D6OT-lXjF" frameborder="0" allowfullscreen></iframe>
        <div data-aos="slide-right">
             <iframe className="rumble" title="Functional Medicine Health Coaching ft. Optimal Root Wellness" width="640" height="360" src="https://www.youtube.com/embed/Q3N9OzN-3iE?si=nvtgCqD2Yn5w5DFv" frameborder="0" allowfullscreen></iframe>

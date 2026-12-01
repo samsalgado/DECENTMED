@@ -4,6 +4,7 @@ import '../info/Info.css';
 import ReactDOM from 'react-dom';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
+import botanicals from "../images copy/botanicals.png";
 import "../App.css";
 import ClinVids from "./clinvid";
 import { Button, Modal } from'react-bootstrap';
@@ -143,6 +144,9 @@ things together right because you are a complex puzzle a very Advanced biochemic
         />
         </div>
       </div>
+       <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                                    <img className='gridimag' src={botanicals} alt='Ac' />
+                                  </a>
       <style jsx>{`
         @media (max-width: 768px) {
           .container-bbblue {

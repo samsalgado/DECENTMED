@@ -3,6 +3,7 @@ import "../App.css";
 import './Info.css';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
+import botanicals from "../images copy/botanicals.png";
 import chelationgraphicES from '../images copy/IMG_9296.jpeg';
 import chelationgraphicNL from '../images copy/IMG_9297.jpeg';
 import chelationgraphicHI from '../images copy/IMG_9310.jpeg';
@@ -34,6 +35,9 @@ const Pgchelation = () => {
               <Button className="custom-btn" href="https://decentmed.org/telehealth" target="_blank">
                 {t("Find Providers")}
               </Button>
+              <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                  <img className='gridimag' src={botanicals} alt='Ac' />
+          </a>
             </div>
  <div data-aos="slide-right" className='gridimage'>
               <iframe

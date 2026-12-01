@@ -4,6 +4,7 @@ import './acu.css';
 import './Info.css';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
+import botanicals from "../images copy/botanicals.png";
 import event6 from "../images copy/airtable.png";
 import { Button } from'react-bootstrap';
 import HealingBen from "./healben";
@@ -45,8 +46,10 @@ const {t} = useTranslation('common');
                      <iframe className="rumble" title="Sound Healing" width="640" height="360" src="https://www.youtube.com/embed/3wMDLvsGszU?si=jH-somtaNgNFsU2J" frameborder="0" allowfullscreen></iframe>
           </div>
         </div>
-        
       </div>
+       <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                                    <img className='gridimag' src={botanicals} alt='Ac' />
+                                  </a>
       <div className="container-blue">
                      <iframe className="rumble" title="Sound Healing" width="640" height="360" src="https://www.youtube.com/embed/gvFt9Xh9iMU?si=PVY_x1ev4W0g7i2f" frameborder="0" allowfullscreen></iframe>
                      <iframe className="rumble" title="Sound Healing" width="640" height="360" src="https://www.youtube.com/embed/k1xiB5xFrqQ?si=QgSv5ucYcmlbs2Xt" frameborder="0" allowfullscreen></iframe>

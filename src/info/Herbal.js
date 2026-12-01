@@ -4,6 +4,7 @@ import "./homeo.css";
 import './Info.css';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
+import botanicals from "../images copy/botanicals.png";
 import gsap from 'gsap';
 import flower from "../images copy/flower.png";
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -79,7 +80,9 @@ with Extreme Caution the root is powerfully resolvent because of its poisonous n
           </div>    
               
         </div>
-
+  <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                <img className='gridimag' src={botanicals} alt='Ac' />
+              </a>
         <div>
          <div className="container-blue">
           <br />

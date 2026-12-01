@@ -5,6 +5,7 @@ import 'aos/dist/aos.css';
 import DETOXIMG from '../images copy/detoxpg.png';
 import Fruits from './fruits';
 import './Info.css';
+import botanicals from "../images copy/botanicals.png";
 import Protocols from './Protocols';
 import { useTranslation } from 'react-i18next'; // Import useTranslation hook
 import { Button, Modal } from 'react-bootstrap';
@@ -50,6 +51,7 @@ const Info3 = () => {
             allowFullScreen
             title="Rumble video player"
           />
+          
         </div>
                
                   <Modal show={showModal} onHide={() => setShowModal(false)} size="lg" centered className="custom-modal">
@@ -66,7 +68,9 @@ const Info3 = () => {
                 </Modal.Footer>
               </Modal>
       </div>
-
+ <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                                         <img className='gridimag' src={botanicals} alt='Ac' />
+                                 </a>
       <div className="title-container">
         <Protocols />
       </div>

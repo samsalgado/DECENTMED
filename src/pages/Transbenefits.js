@@ -17,6 +17,7 @@ import ns5 from "../images copy/ns5.png";
 import ns6 from "../images copy/ns6.png";
 import slow from "../images copy/slowdown.png";
 import TsBenefits from "./tben";
+import botanicals from "../images copy/botanicals.png";
 import flow from "../images copy/flow.png";
 import ReactDOM from 'react-dom';
 import r from "../images copy/r.png";
@@ -165,6 +166,9 @@ useEffect(() => {
         />
         </div>
       </div>
+       <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                                                <img className='gridimag' src={botanicals} alt='Ac' />
+                                              </a>
        <div className='gridimage'>
          <div data-aos="slide-right" className="container-blue">
           <iframe

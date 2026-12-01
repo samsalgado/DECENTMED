@@ -8,6 +8,7 @@ import totalcare from '../images copy/totalcare.png';
 import naturopathy from '../images copy/naturopathybenefits.png';
 import { useTranslation } from 'react-i18next';
 import Collapsible from 'react-collapsible';
+import botanicals from "../images copy/botanicals.png"
 import NatStudy from './naturopathystudy';
 import NatExplained from './NatExplained';
 import { Button, Modal } from 'react-bootstrap';
@@ -63,7 +64,9 @@ const Naturo = () => {
         <div>
         
         <div className="container-blue" data-aos="slide-left">
-
+ <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
+                                    <img className='gridimag' src={botanicals} alt='Ac' />
+                                  </a>
                 <div data-aos="slide-right" className="container-blue">            
               <iframe
               width="100%"
