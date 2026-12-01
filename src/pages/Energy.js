@@ -116,8 +116,27 @@ const learnmore = () => {
       <iframe width="560" height="315" src="https://www.youtube.com/embed/dmw4nDIS3ac?si=facb93zUWm9dOjDq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <div data-aos="slide-right" className="container-blue">
- 
+                  <h2>{t("Understanding Energy Healing")}</h2>
+                         <iframe width="560" height="315" src="https://www.youtube.com/embed/e3GGVeTSWck?si=uWhIYFWo7h3SPJi_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                      <Button className="custom-btn" href="https://www.elite-cc.store/" target="_blank">{t("Try Energy Healing")}</Button>
+       <br />
+       <br />
+
+       <iframe width="560" height="315" src="https://www.youtube.com/embed/RaPdlC93eQs?si=VgO4MP6kmKVtFRUO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                      <Button className="custom-btn" href="https://calendly.com/mgreenan89/30min?month=2026-12" target="_blank">{t("Try Energy Healing")}</Button>
+       <br />
+       <br />
+       <iframe width="560" height="315" src="https://www.youtube.com/embed/Hjm_xTXwAgU?si=u85ZjUMCY9k1FXHu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                      <Button className="custom-btn" href="https://miracleinspirations.com/contact/" target="_blank">{t("Try Energy Healing")}</Button>
+<br />
+<br />
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/yO5iGzDw96s?si=rNNQbbjwcJHEKyo0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                      <Button className="custom-btn" href="https://schedulewithdeborahesplin.as.me/schedule/c8f159b0/category/%2520Begin%2520Here%252C%2520Free%2520Discovery%2520Chat/appointment/93141649/calendar/14072380?categories" target="_blank">{t("Try Energy Healing")}</Button>
+<br />
+<br />
                 <div>
+                  <br />
+                  <br />
                 <h2>{t("What is Shamanic Healing?")}</h2>
       <p className='pr'>-{t("Releasing liming beliefs and patterns")}</p>
       <p className='pr'>-{t("Connecting more deeply with the self, the higher self, the authentic self")}</p>

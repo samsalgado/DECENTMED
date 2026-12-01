@@ -20,7 +20,7 @@ const MeditationInfo = () => {
        <div data-aos="slide-right" className="container-blue">
        <h1 className='logotitle'>{t('Meditation')}</h1>
       </div>
-      <iframe width="100%" height={500}     src="https://www.dropbox.com/scl/fi/y5kpcrwpmrobc663kooos/Serenity-Meditation.mp4?rlkey=t87qsx58r2mc9h5xim06lbf34&st=tdfjf5q9&raw=1" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+      <iframe width="100%" height={500} src="https://www.youtube.com/embed/lbd4uvwkUqo?si=uNGNNZWXyGO9PbXD" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
                    
                         {showModal && ReactDOM.createPortal(
                         
@@ -39,7 +39,7 @@ const MeditationInfo = () => {
                     </Modal>,
                     document.body)}
       <div style={{ marginTop: '20px', width: '100%' }}>
-        <Button style={{ marginRight: '20px' }} className="custom-btn" href="https://sanjivana.com/" target="_blank">{t('Visit Serenity Meditations')}</Button>
+        <Button style={{ marginRight: '20px' }} className="custom-btn" href="https://wa.me/c/94706681992" target="_blank">{t('Visit Serenity Meditations')}</Button>
         <Button className="custom-btn" href="mailto:serenitymeditation2021@gmail.com" onClick={(e) => handleMailClick(e, 'serenitymeditation2021@gmail.com')}>{t('Contact')}</Button>
       </div>
       <br />
