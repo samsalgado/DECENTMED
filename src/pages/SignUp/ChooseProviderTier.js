@@ -1,7 +1,9 @@
 import React, { useState } from "react";
-import BLACKFRIDAY_TIER1 from "../../images copy/BLACKFRIDAYTIER1.png";
-import BLACKFRIDAY_TIER2 from "../../images copy/BLACKFRIDAYTIER2.png";
+//import BLACKFRIDAY_TIER1 from "../../images copy/BLACKFRIDAYTIER1.png";
+//import BLACKFRIDAY_TIER2 from "../../images copy/BLACKFRIDAYTIER2.png";
 import tier0 from "../../images copy/Screenshot 2026-07-06 at 9.39.46 AM.png";
+import tier2 from '../../images copy/Screenshot 2026-11-16 at 9.27.00 PM.png';
+import tier1 from "../../images copy/Screenshot 2026-11-16 at 9.29.42 PM.png";
 import { useTranslation } from 'react-i18next';
 import { Helmet } from 'react-helmet';
 import "../../info/authform.css";
@@ -17,8 +19,8 @@ import '../Styles/AuthForm.css';
 // between the quotes.
 const TIERS = [
   { id: "tier0", label: "Tier 0 — $500", img: tier0, paymentLink: "https://buy.stripe.com/3cIfZi87K6Uu3be1e08Ra0j" },
-  { id: "tier1", label: "Tier 1 — $500", img: BLACKFRIDAY_TIER1, paymentLink: "https://buy.stripe.com/eVq9AU3Ru92CbHK8Gs8Ra0h" },
-  { id: "tier2", label: "Tier 2 — $2000", img: BLACKFRIDAY_TIER2, paymentLink: "https://buy.stripe.com/eVq6oI2Nq4MmfY0cWI8Ra0i" },
+  { id: "tier1", label: "Tier 1 — $1500", img: tier1, paymentLink: "https://buy.stripe.com/5kQ28sco0ceOeTWbSE8Ra0b" },
+  { id: "tier2", label: "Tier 2 — $4000", img: tier2, paymentLink: "https://buy.stripe.com/4gMbJ273G1Aa7ru9Kw8Ra0k" },
 ];
 
 const ChooseProviderTier = () => {
