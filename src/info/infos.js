@@ -11,7 +11,7 @@ import mindset from "../images copy/maxresdefault (1).jpg";
 import tsnmee from "../images copy/diabesity (2).png";
 import SummitInfo from './infosummit';
 import energy from "../images copy/energysummit.png";
-import azts from "../images copy/energysummit.png";
+import azts from "../images copy/Screenshot 2026-12-02 at 5.16.59 PM.png";
 import { Button } from 'react-bootstrap';
 import SummitForm from './SummitForm';
 import "../App.css";

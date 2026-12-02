@@ -8,7 +8,6 @@ import { useTranslation } from 'react-i18next';
 import { Helmet } from 'react-helmet';
 import "../../info/authform.css";
 import '../Styles/AuthForm.css';
-
 // Provider signup goes straight to Stripe-hosted checkout (Stripe Payment Links).
 // No account, password, or DecentMed server/database is involved — Stripe
 // collects the provider's name, email and card, and you see every signup in
