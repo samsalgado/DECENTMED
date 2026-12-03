@@ -192,10 +192,10 @@ const Providerpage = () => {
       <div data-aos="slide-right" className="container-blue">
         <h1 className="logotitle">{t("Turn Your Expertise Into a Steady Flow of Paying Clients")}</h1>
        <p className='pr'>
-        {t("DecentMed is a holistic medicine information portal and growth consultancy connecting practitioners with patients. Beyond a standard directory, we provide off-platform lead generation and conversion rate optimization consultancy to scale your practice. We syndicate your video content, reviews, and case studies to our platform and the censorship-resistant Nostr network, delivering patient discovery, professional credibility, and a permanent online presence.")}
+        {t("DecentMed — a holistic medicine information portal connecting patients with providers. We post provider educational content on our platform and on a decentralized platform called Nostr to validate the effectiveness of holistic medicine and increase patient/client acquisition for our provider base.")}
         </p>
         <p className='pr'>
-        {t("Traditional directories list your name and leave you to figure out the rest. DecentMed is a holistic medicine information portal engineered to turn your expertise into a steady stream of pre-qualified clients. While we are not a traditional marketing agency, we provide high-impact infrastructure, off-platform lead generation, and conversion rate optimization tools designed to grow your practice.")}
+        {t("Unlike traditional directories, DecentMed is a conversion rate optimization agency built to ensure you get more clients/patients. Upon sign up, you receive a video interview and conversion rate optimization services like SEO, AEO and sales assistance (strategic networking, booking on your behalf or walking you through the close). Furthermore, every provider has a different goal - our strategy is fluid and deployed based on your needs.")}
         </p>
         <Button className="custom-btn" href={BOOK_MEETING_URL} target="_blank">
         {t('Book Meeting')}

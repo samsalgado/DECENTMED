@@ -1,30 +1,31 @@
 import React from "react";
 import '../App.css';
+import './ourvalues.css';
 import { useTranslation } from 'react-i18next';
 function Values() {
     const { t } = useTranslation("common");
     
     return (
         <>
-        <div className="container-blue">
-            <div className="row justify-content-center">
-                <div className="col-12 col-sm-6 col-md-3 text-center mb-4">
+        <div className="container-blue values-section">
+            <div className="values-grid">
+                <div className="values-card">
                     <h3>{t('Education')}</h3>
-                    <p className="edu">{t('Video Education Platform featuring each Holistic Medicine modality. Our team offers interviews to all providers on the platform and seeks to collaborate with them to create educational series for their specific modality.')}</p>
+                    <p className="edu">{t('Get access to holistic medicine information across 21 modalities from the providers who specialize in them.')}</p>
                 </div> 
-                <div className="col-12 col-sm-6 col-md-3 text-center mb-4">
+                <div className="values-card">
                     <h3>{t('Standardized Documentation')}</h3>
-                    <p className="edu">{t("Boosting evidence-based claims by posting provider studies on our platform and a decentralized network.")}</p>
+                    <p className="edu">{t("To ensure that the information cannot be taken down, information is posted on a decentralized network called Nostr.")}</p>
                 </div>
-                <div className="col-12 col-sm-6 col-md-3 text-center mb-4"> 
+                <div className="values-card"> 
                     <h3>{t('Decentralized Medicine Payout')}</h3>
                     <p className="edu">{t('We offer provider payouts from our Apothecary, Content Library and various Affiliate Programs like Promeed.com, Wish Garden Herbs and more.')}</p>
                 </div>
-                <div className="col-12 col-sm-6 col-md-3 text-center mb-4">
+                <div className="values-card">
                 <h3>
-            {t('Holistic Marketing')}
+            {t('Conversion Rate Optimization Agency')}
                 </h3>
-            <p className="edu">{t('Our team is comprised of SEO experts, to ensure you get more patients.')}</p>
+            <p className="edu">{t('DecentMed is a Conversion Rate Optimization Agency that deploys conversion rate optimization services like SEO, AEO and sales assistance (strategic networking, booking on your behalf or walking you through the close) to ensure that our providers obtain new business from our platform.')}</p>
             </div>
             </div>
             </div>

@@ -1,0 +1,35 @@
+/* Our Values — zoom/viewport-proof layout.
+   Cards wrap automatically (auto-fit grid) as the effective viewport shrinks
+   (e.g. browser zoom 175%+), and headings scale + wrap instead of overlapping. */
+.container-blue.values-section .values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.container-blue.values-section .values-card {
+  text-align: center;
+  min-width: 0;
+}
+
+.container-blue.values-section .values-card h3 {
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  font-size: clamp(1.1rem, 1rem + 0.6vw, 1.5rem);
+  font-weight: 800;
+  color: #2b2222;
+  letter-spacing: 0.08em;
+  line-height: 1.25;
+  margin: 0 0 0.75rem;
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: auto;
+}
+
+.container-blue.values-section .values-card .edu {
+  font-size: clamp(0.95rem, 0.9rem + 0.25vw, 1.1rem);
+  line-height: 1.5;
+  margin: 0;
+  overflow-wrap: break-word;
+}
