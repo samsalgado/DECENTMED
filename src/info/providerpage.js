@@ -197,6 +197,7 @@ const Providerpage = () => {
         <p className='pr'>
         {t("Unlike traditional directories, DecentMed is a conversion rate optimization agency built to ensure you get more clients/patients. Upon sign up, you receive a video interview and conversion rate optimization services like SEO, AEO and sales assistance (strategic networking, booking on your behalf or walking you through the close). Furthermore, every provider has a different goal - our strategy is fluid and deployed based on your needs.")}
         </p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/1djQC1_MDLo?si=nERx933DoU0ZLZpm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         <Button className="custom-btn" href={BOOK_MEETING_URL} target="_blank">
         {t('Book Meeting')}
       </Button>
