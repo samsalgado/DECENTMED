@@ -321,8 +321,15 @@ have our first In person event tomorrow in Puerto Varta, Mexico if anyone wants 
         height: 'auto'
       }}
     />
+    <Button className="custom-btn" href="https://lori-graham.com/contact" target="_blank">
+                {t("Book Consult with Lori")}
+              </Button>
     </div>
     </div>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/eei9g4XuBDw?si=5xoDyQL8_88GRXtu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                 <Button className="custom-btn" href="https://randyrolfe.com/contactus" target="_blank">
+                {t("Book Consult with Randy")}
+              </Button>
      <a href="https://christophersorganicbotanicals.com/product-category/kratom/">
                                     <img className='gridimag' src={botanicals} alt='Ac' />
                                   </a>
