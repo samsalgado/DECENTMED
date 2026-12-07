@@ -41,20 +41,7 @@ const { t } = useTranslation("common");
     width: "100%"
   }}
 >
-  <iframe
-    src="https://www.youtube.com/embed/W0Iyaw8x5RY"
-    title="Scheduled YouTube Livestream"
-    style={{
-      position: "absolute",
-      top: 0,
-      left: 0,
-      width: "100%",
-      height: "100%",
-      border: 0
-    }}
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-  />
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/uhTm4qlxbJk?si=sxFGxygaxoSwUC7J" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
             <SummitForm />
             <br />
