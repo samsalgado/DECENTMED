@@ -11,7 +11,7 @@ import mindset from "../images copy/maxresdefault (1).jpg";
 import tsnmee from "../images copy/diabesity (2).png";
 import SummitInfo from './infosummit';
 import energy from "../images copy/energysummit.png";
-import azts from "../images copy/Screenshot 2026-12-07 at 10.09.00 AM.png";
+//import azts from "../images copy/Screenshot 2026-12-07 at 10.09.00 AM.png";
 import { Button } from 'react-bootstrap';
 import SummitForm from './SummitForm';
 import "../App.css";
@@ -28,21 +28,10 @@ const { t } = useTranslation("common");
           <div className="container-blue">
             <div>
               <div>
-            <img className='gridimag' src={azts} alt='DecentMed Summit' />
-            </div>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/SI9Vua9MBVA?si=wPIXOex4x9WtbyWh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>            
+{/* <img className='gridimag' src={azts} alt='DecentMed Summit' /> */}            </div>
             <div>
             <h1>{t('Sign Up')}</h1>
-  <div
-  style={{
-    position: "relative",
-    paddingBottom: "56.25%",
-    height: 0,
-    overflow: "hidden",
-    width: "100%"
-  }}
->
-  <iframe width="560" height="315" src="https://www.youtube.com/embed/uhTm4qlxbJk?si=sxFGxygaxoSwUC7J" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
             <SummitForm />
             <br />
             <a href='https://telehealth.decentmed.org/signup'>
