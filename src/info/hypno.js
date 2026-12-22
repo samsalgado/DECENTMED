@@ -179,6 +179,19 @@ const {t} = useTranslation('common');
   </div>
      <img className='gridimage' src={ss} alt='SHEA SHULMAN THERAPY' />
 </Collapsible>
+   <Collapsible trigger={<h3 className="collapsible-trigger">{t('Luminous Mind Hypnotherapy')}</h3>}>
+  <div className="row">
+     <iframe
+              src="https://www.youtube.com/embed/Mv08ls3HCDg?si=2ryTV0UrZEq0hE2D"
+              title='What is Hypnotherapy'
+              allow="autoplay"
+              width="900"
+              height="506"
+              allowFullScreen
+            />  
+  </div>
+<Button className="custom-btn" href="tel:+18029899992">{t("Book Hypnotherapy Session")}: (802) 989-9992</Button>
+</Collapsible>
         <br></br>
         <div className="row justify-content-center">
         <h2 style={{textAlign:"center"}}>{t("Executive Performance Coaching")}</h2>

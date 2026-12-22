@@ -217,7 +217,6 @@ themerlingroupworld.com/ayurveda for more.
           <div data-aos="slide-right" className='container-blue'>
       <h2>{t("Ayurvedic Oil & Related Ayurvedic Treatments for Pain")}</h2>
       </div>
-      <iframe width="560" height="315" src="https://www.youtube.com/embed/hiaYRf_KTKU?si=TT5Px1p5EvevX7b-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
      <a href='https://grhc.love/painrelief' alt="Ayurvedic Oil Pain Treatment">
             <img className='gridimage' src={pain1} alt='Ayurvedic Oil Pain Treatment' />
              </a>
@@ -231,6 +230,10 @@ themerlingroupworld.com/ayurveda for more.
             <img className='gridimage' src={pain4} alt='Ayurvedic Oil Pain Treatment' />
              </a>
              <div data-aos="slide-right" className="container-blue">
+      <h2>{t("Ayurvedic Meaning")}</h2>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/hiaYRf_KTKU?si=TT5Px1p5EvevX7b-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/G4nH6Kv1QL8?si=zAS0mTHUP5yMRTT3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/DQIgxCJk88E?si=XBTdnHYO8ZNQXKFZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                 <iframe width="100%" height={550} src="https://www.youtube.com/embed/fq3-RO6vc54?si=ll3WkLxskSh_oGMY"  title={t('YouTube video player')} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
               <Button className="custom-btn" onClick={pain}>
                     {t("Experience Pain Relief")}
