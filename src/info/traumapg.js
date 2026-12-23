@@ -194,6 +194,10 @@ plan and YouTube.com/amazinglifedesign. You can also visit their websites at ama
       <div data-aos="slide-right" className='content-wrapper' style={{
           flex: '1'
         }}>
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/d6C0ey9DEr0?si=_6HksPzrVbGTg6Vs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                       <Button className="custom-btn" href="https://amazinglifedesign.com/" >{t("Experience Trauma Relief")}</Button>  {/* Added Bootstrap Button */}
+            <br />
+             <br />
           <h3>{t("Seeking 'Somatic Therapy near me'?")}</h3>
       <p>{t("Based on her training and research in Somatic Experiencing ®, trauma-informed yoga, and Pranayama Breathwork, Angela has curated a series of exercises that combine elements of each of these modalities to expose her clients to a variety of approaches that can provide them immediate body-mind relief from stress and trauma.")}</p>
       <p>{t("Clients can select the exercises that work best for them and use different combinations, or they can adopt one or two exercises to do daily as a means of calming their nervous systems (i.e., shifting from a sympathetic [fight or flight] to a parasympathetic [rest and digest] state. In addition, these exercises can improve vagus nerve functioning, interrupt thought rumination, and facilitate the release of strong emotions such as fear, anger, shame, and sadness.")}</p>
