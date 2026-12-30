@@ -5,6 +5,7 @@ import Topbar from './topbar';
 import Footer from '../footer';
 import { handleMailClick } from '../utils/mailFallback';
 import shea from "../cards/shea.jpg";
+import rachel from "../cards/rachel.webp";
 import don from "../cards/don.jpg";
 import Green from '../cards/Green-hypnotherapy.png';
 import mail from "../images copy/mail.png";
@@ -115,16 +116,54 @@ const handleSearch = () => {
       image: shea,
       link: "https://sheashulmantherapy.com/",
       buttonText: t("Learn More"),
+      bio: t("rachel"),
+      badges: [
+        t("Stress and Anxiety Relief"),
+        t("Addictions and Habit Control"),
+        t("Dreamwork")
+      ],
+      mail: "luminousmindhypnotherapy@yahoo.com",
+    },
+    {
+            id:"United States",
+      name:t("Hypnosis Silver Spring"),
+      city:t("Silver Springs, Maryland"),
+      locationLabel:t("United States"),
+      image:don,
+      link:"https://calendly.com/donald-pelles/hypnotherapy-consultation?month=2026-03",
+      buttonText: t("Book Consulation"),
+      bio:t("Donald Pelles, Ph.D., is a hypnotherapist based in Silver Spring, MD, working with clients over the internet. He helps individuals resolve difficult challenges and transform how they experience their lives, using his Empowered Self Framework. Through targeted hypnotherapy and NLP, Donald works with clients to move beyond anxiety, fears, unwanted habits, and performance blocks, while also enhancing focus, confidence, and effectiveness in the moments that matter most. His work supports lasting, authentic change and a greater sense of clarity, ease, and high-level performance. Hypnotherapy is Donald’s third successful career; he was previously a mathematics professor and later a software developer. He is happily married to Rosalyn Pelles, and they have three sons and three grandchildren."),
+      badges:[
+        t("Rewire Unconscious patterns"),
+        t("Executive High Performance Coaching"),
+        t("Advanced NLP"),
+        t("Sports Hypnosis"),
+        t("Self-Hypnosis")
+      ],
+      iframe:"https://www.youtube.com/embed/AI1uRqbSUgQ?si=B08d14I-3TsipDXa",
+      mail: "don@hypnosissilverspring.com",
+      youtube: "https://www.youtube.com/channel/UCfd_0ah70XzLzHyyxOy7F9w",
+      serviceAreas: t("DC Metro Area, Houston, Durham NC, Raleigh NC, Chapel Hill NC, Atlanta, and everywhere else, via the Internet")
+    },
+     {
+      id: 'United States',
+      name: t("Luminous Mind Hypnotherapy"),
+      city: 'sarasota',
+      locationLabel: t("Bristol, Vermont"),
+      image: rachel,
+      link: "https://luminousmindhypnotherapy.com/",
+      buttonText: t("Learn More"),
       bio: t("shea_bio"),
       badges: [
         t("Subconscious Reprogramming"),
         t("EMDR"),
         t("Overcome Trauma")
       ],
-      iframe: "https://www.youtube.com/embed/tWy0oFz82yw",
+      iframe: "https://www.youtube.com/embed/Mv08ls3HCDg?si=5IR4Qirl5sgJVJZZ",
       mail: "sheashulmantherapy@outlook.com",
       instagram: "https://www.instagram.com/sheashulmantherapy/",
       facebook: "https://www.facebook.com/p/Shea-Shulman-Therapy-100084499541130/"
+
     }
   ];
 

@@ -7,6 +7,10 @@ import { useTranslation } from "react-i18next";
 import Collapsible from 'react-collapsible';
 import dp from "../images copy/dp.png";
 import AOS from 'aos';
+import r3 from "../images copy/r3.png";
+import r2 from "../images copy/r2.png";
+import r0 from "../images copy/r0.png";
+import r4 from "../images copy/r4.png";
 import botanicals from "../images copy/botanicals.png";
 import ss from "../images copy/ss.png";
 import 'aos/dist/aos.css';
@@ -15,6 +19,8 @@ import ssreview from "../images copy/Screenshot 2026-03-21 at 7.55.32 AM.png";
 import greenreview from "../images copy/greenreview.png";
 import ReactDOM from 'react-dom';
 import Hypnostudies from "./hypnostudy";
+import Foodstudies from "./foodaddiction";
+
 const HYPNO = () => {
 const {t} = useTranslation('common');
    useEffect(() => {
@@ -44,7 +50,7 @@ const {t} = useTranslation('common');
         }} data-aos="slide-right">
           <h1>{t("What is Hypnotherapy?")}</h1>
           <p className='pr'>{t("Hypnotherapy is a therapeutic technique that uses guided hypnosis to help individuals achieve a relaxed, focused state of mind, increasing their suggestibility and enabling them to address various issues. Hypnotherapy helps to break subconscious blocks that arise throughout people's lives. Utilize hypnotherapy to empower yourself and become your optimal YOU.")}</p>
-          <h2 className='pr'>{t("Shea Shulman Therapy: Hypnotherapy for Trauma")}</h2>
+          <h2 style={{textAlign:"center"}}>{t("Shea Shulman Therapy: Hypnotherapy for Trauma")}</h2>
           <p className='pr'>-{t("Clients are not required to re-live painful or traumatic experiences.")}</p>
           <p className='pr'>-{t("My hypnotherapy methodology creates fast, noticeable change beginning in the very first session.")}</p>
           <p className="pr">-{t("By working directly with the subconscious mind, I help clients eplace trauma, fear, doubt, grief, guilt, shame, stress, and anxiety with strength, certainty, emotional freedom, and the ability to move forward with confidence and happiness.")}</p>
@@ -53,6 +59,16 @@ const {t} = useTranslation('common');
           <p className="pr">{t("Sports Performance Coaching with Donald Pelles, Ph.D., is designed for athletes who want to perform at their highest level, consistently and under pressure. This work focuses on the mental side of performance, where outcomes are often decided.")}</p>
           <p className="pr">{t("Using targeted hypnotherapy and his Empowered Self Framework, Donald helps athletes deliberately access “the zone”, that state of simultaneous focus and relaxation where movement becomes fluid, timing sharpens, and execution feels natural. Through mental rehearsal, state control, and precise internal alignment, athletes strengthen mental toughness, refine technique, and perform with greater ease and consistency.")}</p>
           <p className="pr">{t("Limiting patterns such as hesitation, overthinking, or performance anxiety are resolved at their unconscious source, allowing training to translate more fully into competition. The result is a stronger, more reliable mental game, greater confidence, and the ability to perform with clarity, intensity, and control when it matters most.")}</p>
+          <h2 style={{textAlign:"center"}}>{t("Dreamwork Hypnotherapy")}</h2>
+          <p className="pr">{t("Ever wake up from a vivid dream and think, 'What on earth was that about?' Your dreams are more than random images—they are a direct line to your subconscious mind, filled with symbols, unresolved emotions, and untapped wisdom.")}</p>
+          <p className="pr">{t("Hypnotic dreamwork gently bridges the veil between your waking mind and the dream realm, allowing you to step back into meaningful dreams in a state of peaceful trance. Using gentle hypnosis, we can safely revisit those lingering, confusing, significant or recurring dreams while you are awake, calm, and completely comfortable. Forget one-size-fits-all dream dictionaries; this is all about discovering what your dreams mean to you.")}</p>
+          <p className="pr">{t("Think of a session like hitting pause on a movie so we can explore the scene together. In a deeply relaxed state, you stay fully in control as we chat with dream characters, change the ending of a stressful nightmare, explore significant interactions and symbols, or set intentions for more peaceful sleep. Whether you're tired of restless nights or just curious about what your subconscious is up to, hypnotic dreamwork is a supportive, eye-opening way to bring more clarity and ease into your everyday life.")}</p>
+          <h2 style={{textAlign:"center"}}>{t("Past Life Regression Hypnosis")}</h2>
+          <p className="pr">{t("Have you ever felt an instant, unexplainable connection to a place, a person, or a recurring pattern in your life that just doesn't seem to make sense? Past life regression is a relaxed, guided hypnosis session that helps you tap into your subconscious mind to explore those deeper stories.")}</p>
+          <p className="pr">{t("Past life regression is a guided journey into the deeper wisdom of your soul. Through gentle relaxation and meditative hypnosis, we access the timeless memories and experiences held within your subconscious and energetic field. This practice allows you to explore previous incarnations, understand karmic ties, ancestral imprints and the deeper spiritual purpose behind the challenges or connections you are experiencing in this lifetime.")}</p>
+                    <h2 style={{textAlign:"center"}}>{t("Somatic Hypnotherapy")}</h2>
+          <p className="pr">{t("Somatic Hypnotherapy identifies and discharges unresolved physical and emotional responses at their bodily source. By communicating directly with the body through specific techniques, we tap into and release blocks at the cellular memory level. This aids in recovery from longterm illness and the body’s pain and emotional responses to illness, injury, stress and anxiety. Further somatic techniques include body-talk sourcing and the meridian system of the body to instruct the body to clear blockages, and restore a state of balance.")}</p>
+          <p className="pr">{t("When we are injured or ill, our body initially often shuts down some of the function of the affected areas as part of homeostasis. The nervous system can also become overwhelmed and continue pain signal looping, or disconnection from areas that need repair. Somatic Hypnotherapy works directly with the body-mind connection to locate these areas and instruct the body to clear them, working together from the subconscious mind in a relaxed safe way to aid physical, emotional, and mental systemic restoration.")}</p>
           <Button className="custom-btn" href="https://decentmed.org/hypnopract" target="_blank">{t("Book Hypnotherapy Session")}</Button>  {/* Added Bootstrap Button */}
         </div>
         <div className="vertical-video" style={{ maxWidth: '400px' }}>
@@ -181,6 +197,7 @@ const {t} = useTranslation('common');
 </Collapsible>
    <Collapsible trigger={<h3 className="collapsible-trigger">{t('Luminous Mind Hypnotherapy')}</h3>}>
   <div className="row">
+            <img src={r0} className="gridimage" alt="Hypnosis Silver Spring" />
      <iframe
               src="https://www.youtube.com/embed/Mv08ls3HCDg?si=2ryTV0UrZEq0hE2D"
               title='What is Hypnotherapy'
@@ -189,7 +206,12 @@ const {t} = useTranslation('common');
               height="506"
               allowFullScreen
             />  
+                        <a href="https://www.google.com/search?q=rachel+elion+baird+google+reviews&oq=rachel+elion+baird+google+reviews&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRigATIHCAUQIRigAdIBCDcxNjJqMGo3qAIAsAIA&sourceid=chrome&source=chrome.ob&ie=UTF-8#sv=CAESzQEKuQEStgEKd0FERGJXZVlzaUhjb1I3TDJYR2owY3ZaMlBZUUdZOEhUQnU5ZDBIWmtXUU9XUE9hQWt2NzVqVzRJUnVwRHVWeElPdFlKNEtaY21NQjJLMFkyaEFJbDJqM0lmekhLVmN5YzFYTGgwQV9RV2c2bUFqcUJBRzV4ZUVFEhdLRUUwYV9xQ0Y3Nmo1Tm9QaHEza3FRURoiQUhOMEU3SE5lSUZwY2k4YkJWbWFwekFmbWFHUjNWM1VhZxIEODA1MRoBMyoAMAA4AUAAGAAgkqzW7QxKAhAB"><img src={r2} className="gridimag" alt="Google Reviews" /></a>
+                        <a href="https://www.google.com/search?q=rachel+elion+baird+google+reviews&oq=rachel+elion+baird+google+reviews&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRigATIHCAUQIRigAdIBCDcxNjJqMGo3qAIAsAIA&sourceid=chrome&source=chrome.ob&ie=UTF-8#sv=CAESzQEKuQEStgEKd0FERGJXZVlzaUhjb1I3TDJYR2owY3ZaMlBZUUdZOEhUQnU5ZDBIWmtXUU9XUE9hQWt2NzVqVzRJUnVwRHVWeElPdFlKNEtaY21NQjJLMFkyaEFJbDJqM0lmekhLVmN5YzFYTGgwQV9RV2c2bUFqcUJBRzV4ZUVFEhdLRUUwYV9xQ0Y3Nmo1Tm9QaHEza3FRURoiQUhOMEU3SE5lSUZwY2k4YkJWbWFwekFmbWFHUjNWM1VhZxIEODA1MRoBMyoAMAA4AUAAGAAgkqzW7QxKAhAB"><img src={r3} className="gridimag" alt="Google Reviews" /></a>
+                        <a href="https://www.google.com/search?q=rachel+elion+baird+google+reviews&oq=rachel+elion+baird+google+reviews&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRigATIHCAUQIRigAdIBCDcxNjJqMGo3qAIAsAIA&sourceid=chrome&source=chrome.ob&ie=UTF-8#sv=CAESzQEKuQEStgEKd0FERGJXZVlzaUhjb1I3TDJYR2owY3ZaMlBZUUdZOEhUQnU5ZDBIWmtXUU9XUE9hQWt2NzVqVzRJUnVwRHVWeElPdFlKNEtaY21NQjJLMFkyaEFJbDJqM0lmekhLVmN5YzFYTGgwQV9RV2c2bUFqcUJBRzV4ZUVFEhdLRUUwYV9xQ0Y3Nmo1Tm9QaHEza3FRURoiQUhOMEU3SE5lSUZwY2k4YkJWbWFwekFmbWFHUjNWM1VhZxIEODA1MRoBMyoAMAA4AUAAGAAgkqzW7QxKAhAB"><img src={r4} className="gridimag" alt="Google Reviews" /></a>
+
   </div>
+  
 <Button className="custom-btn" href="tel:+18029899992">{t("Book Hypnotherapy Session")}: (802) 989-9992</Button>
 </Collapsible>
         <br></br>
@@ -205,6 +227,10 @@ const {t} = useTranslation('common');
    <Collapsible trigger={<h3 className="collapsible-trigger">{t('Hypnotherapy Case Study')}</h3>}>
         <Hypnostudies />
         <Button className="custom-btn" href="https://themerlingroupworld.com/hypnopract" target="_blank">{t("Book Hypnotherapy Session")}</Button>  {/* Added Bootstrap Button */}
+        </Collapsible>
+         <Collapsible trigger={<h3 className="collapsible-trigger">{t('Hypnotherapy Food Addiction Case Study')}</h3>}>
+        <Foodstudies />
+<Button className="custom-btn" href="tel:+18029899992">{t("Book Hypnotherapy Session")}: (802) 989-9992</Button>
         </Collapsible>
         </div>
         </div>
