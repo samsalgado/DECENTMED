@@ -6,6 +6,8 @@ import HealthCoaching from './healthcoaching';
 import amber from "../images copy/amber.png";
 import './Info.css';
 import gsap from "gsap";
+import CaseStudy from "./scb";
+import Collapsible from 'react-collapsible';
 import botanicals from "../images copy/botanicals.png";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import cdm from "../images copy/cdm.png";
@@ -19,6 +21,9 @@ const PreventWellness = () => {
   const learnmore = () => {
     window.location.href = 'https://decentmed.org/signup/provider'
   }   
+   const doingenuff = () => {
+    window.location.href = 'https://calendly.com/sherryl-scbhealthcoaching/30min?month=2026-12'
+  } 
 useEffect(() => {
   gsap.registerPlugin(ScrollTrigger);
 
@@ -105,6 +110,25 @@ useEffect(() => {
       <p className='pr'>-{t("Supports to make aligned decisions")}</p>
       <p className='pr'>-{t("Offers Action plans, guidance and follow up")}</p>
       </div>
+       <div>
+                <h2>{t("Holistic Health Coaching with SCB Health Coaching")}</h2>
+      <p className='pr'>{t("At SCB Health Coaching, I work with women who are past menopause and experiencing brain fog, low energy, disrupted sleep, digestive challenges, and overwhelm — changes they may have started accepting as a normal part of aging.")}</p>
+      <p className='pr'>{t("Through my Whole Healthy Method, we uncover patterns, recognize the body's often- overlooked signals, and address the interconnected factors influencing physical, cognitive, and emotional well-being.")}</p>
+      <p className='pr'>{t("My approach is built around three foundational pillars:")}</p>
+      <p className='pr'>-{t("Reduce Overload — Regulate the nervous system and reduce the physical, mental, and emotional demands that interfere with well-being.")}</p>
+      <p className='pr'>-{t("Rebuild Capacity — Strengthen the body's resources through intentional nourishment, gut health, movement, and sustainable lifestyle practices.")}</p>
+      <p className='pr'>-{t("Protect the Future — Support long-term cognitive health, restorative sleep, resilience, and continued independence.")}</p>
+      <p className='pr'>{t("What distinguishes my approach is not simply which strategies we use, but how and when we implement them. Rather than adding more demands to an already overwhelmed system, we build the capacity to make meaningful, sustainable changes.")}</p>
+      <p className='pr'>{t("The goal is not simply to manage the challenges of aging, but to create the foundation for a vibrant, engaged, and independent life.")}</p>
+                  <Button onClick={doingenuff} target='_blank' className="custom-btn">
+                {t('Book Free Consultation')}
+            </Button> 
+
+      </div>
+       <Collapsible trigger={<h3 className="collapsible-trigger">{t('Case Study')}</h3>}>
+        <CaseStudy />
+<Button className="custom-btn" href="https://calendly.com/sherryl-scbhealthcoaching?lid=liqwqio9k87q&utm_medium=email&utm_source=braze&utm_campaign=EM_Trial_Schedule+A+Meeting&utm_content=text">{t("Book Coaching Session")}</Button>
+        </Collapsible>
             <HealthCoaching />
             
             </div>

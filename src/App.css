@@ -2753,3 +2753,27 @@ td:last-child {
   max-width: 100%;
   overflow: hidden;
 }
+
+/* Health coaching benefit cards (healthcoaching.js): keep long translated
+   headings (e.g. "autoconciencia", "envejecimiento") inside their own column
+   and inside the grey container when the page is zoomed. */
+.health-coaching {
+  overflow-wrap: break-word;
+}
+.health-coaching .row > [class*="col-"] {
+  min-width: 0;
+  container-type: inline-size; /* lets the heading size itself to its column */
+}
+/* Never split a heading word: instead, scale the heading with its column's
+   width (cqi = 1% of the column) so the longest word always fits, at any zoom. */
+.health-coaching .row > [class*="col-"] h3 {
+  font-size: 1.1rem; /* fallback for browsers without container units */
+  font-size: clamp(0.7rem, 8.5cqi, 1.5rem);
+  letter-spacing: 1px;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+/* Dutch has much longer words ("verantwoordelijkheid", 20 letters) */
+.health-coaching[lang^="nl"] .row > [class*="col-"] h3 {
+  font-size: clamp(0.7rem, 6cqi, 1.5rem);
+}

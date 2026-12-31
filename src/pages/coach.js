@@ -13,6 +13,7 @@ import x from "../images copy/x.png";
 import instagram from "../images copy/insta.png";
 import facebook from "../images copy/facebook.png";
 import youtube from "../images copy/youtube.png";
+import scb from "../cards/scb.png";
 //import tiktok from "../images copy/tiktok.png";
 import Lynn from "../cards/lynn.png";
 import caroline from "../cards/caroline.png";
@@ -33,6 +34,7 @@ export default function Coaching() {
   const [showAnil, setShowAnil] = useState(false);
   const [showCaroline, setShowCaroline] = useState(false);
   const [showJohn, setShowJohn] = useState(false);
+  const [showSCB, setShowSCB] = useState(false);
   const [showLynn, setShowLynn] = useState(false);
   const [showAmber, setShowAmber] = useState(false);
   const [showJim, setShowJim] = useState(false);
@@ -95,6 +97,7 @@ const handleSearch = () => {
     setShowJohn(true);
     setShowCaroline(true);
     setShowLynn(true);
+    setShowSCB(true);
     setShowNourishedHearts(true);
     setShowPriscilla(true);
     setShowJessica(true);
@@ -219,6 +222,7 @@ const indiaTerms = [
   }
   setShowAnil(isIndia);
   setShowAmber(true);
+  setShowSCB(true);
   setShowNourishedHearts(isUSA);
   setShowJohn(true); // Always show John
   setShowPriscilla(true); // Always show Priscilla
@@ -269,6 +273,54 @@ const learnmore = () => {
           <div className="provider-card-footer">
             <div className="provider-booking-embed">
               <CalendlyEmbed url="https://calendly.com/cedowey/30min" height={700} />
+            </div>
+          </div>
+        </div>
+      </div>
+    )
+  );
+      const renderSCB = () => (
+    showSCB && (
+      <div className="card provider-card" style={{ border: '1px solid #dee2e6' }} key="sherryl">
+        <div className="card-body provider-card-body">
+          <div className="provider-card-top">
+            <img src={scb} alt="Caroline McQueen" className="provider-photo" />
+            <h2 className="h4 mb-1">{t('SCB Health Coaching')}</h2>
+            <p className="text-muted mb-0">{t("Sherryl Chandley-Brown")}</p>
+          </div>
+
+          <p className="mb-2">
+            <i className="fas fa-map-marker-alt text-primary me-2"></i>
+            {t("Washington, United States")}
+          </p>
+
+          <div className="mb-2">
+            <span className="badge bg-success text-white me-1">{t("USA")}</span>
+            <span className="badge bg-light text-dark me-1">{t("Reduce Overload")}</span>
+            <span className="badge bg-light text-dark me-1">{t("Rebuild Capacity")}</span>
+            <span className="badge bg-light text-dark me-1">{t("Protect the Future")}</span>
+          </div>
+          <div className="provider-video">
+            <iframe src="https://www.youtube.com/embed/jinApwLA9cg?si=9RzKRuMW4tR1Xwgn" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+          </div>
+          <p className="card-text small provider-bio">
+            {t("sarasota")}
+          </p>
+
+          <div className="provider-card-footer">
+            <div className="provider-booking-embed">
+              <CalendlyEmbed url="https://calendly.com/sherryl-scbhealthcoaching?lid=liqwqio9k87q&utm_medium=email&utm_source=braze&utm_campaign=EM_Trial_Schedule+A+Meeting&utm_content=text" height={700} />
+            </div>
+                        <div className="provider-social-icons">
+              <a href="https://www.facebook.com/scbhealthcoaching/" target="_blank" rel="noopener noreferrer" aria-label={t("Facebook")} title={t("Facebook")}>
+                <img src={facebook} alt={t("Facebook")} />
+              </a>
+              <a href="https://www.instagram.com/healthcoachsher/" target="_blank" rel="noopener noreferrer" aria-label={t("Instagram")} title={t("Instagram")}>
+                <img src={instagram} alt={t("Instagram")} />
+              </a>
+              <a href="https://www.linkedin.com/in/sherryl-chandley-brown-nbc-hwc-68080a378/" target="_blank" rel="noopener noreferrer" aria-label={t("LinkedIn")} title={t("LinkedIn")}>
+                <img src={linkedin} alt={t("LinkedIn")} />
+              </a>
             </div>
           </div>
         </div>
@@ -843,6 +895,7 @@ const renderCoachesInOrder = () => {
     coaches.push(renderRamona());
     coaches.push(renderCarol());
     coaches.push(renderJim());
+    coaches.push(renderSCB());
     coaches.push(renderJohn());
     coaches.push(renderCaroline());
     coaches.push(renderJessica());
@@ -900,7 +953,6 @@ const renderCoachesInOrder = () => {
         <meta property="og:title" content={t('Find Health Coaches Near You - Location-Based Coaching Services')} />
         <meta name="description" content={t("Find certified health coaches in your area. Enter your location to see available coaching professionals near you.")} />
         </Helmet>
-
         <header>
           <Topbar />
         </header>
